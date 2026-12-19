@@ -1,4 +1,4 @@
-# Fuentes de investigación (Perplexity)
+[N-Riesgo-Afectados-Nivel-Medidadecontrol.csv](https://github.com/user-attachments/files/36593916/N-Riesgo-Afectados-Nivel-Medidadecontrol.csv)# Fuentes de investigación (Perplexity)
 
 **Enlace compartido del hilo de Perplexity:**
 [Actividad-Riesgosprincipales-Prevencin.csv](https://github.com/user-attachments/files/36593501/Actividad-Riesgosprincipales-Prevencin.csv)
@@ -6,8 +6,9 @@
 ---
 
 ## Búsqueda 1
-- **Pregunta que hice:**¿Qué riesgos hay en las actividades y en el trabajo del lodge, y cómo se previenen? 
-- **Dato obtenido:**
+- **Pregunta que hice:** Identifiqué 13 riesgos entre huéspedes y personal: 5 altos, 5 medios y 3 bajos. La clasificación es una valoración cualitativa mía, basada en la gravedad y la probabilidad típicas de cada actividad. No es una matriz medida en su establecimiento.
+- **Dato obtenido:**https://www.perplexity.ai/session/f1ead832-67a8-4dc5-a3f9-352ef0d43913
+
 
 ## Búsqueda 2
 - **Pregunta que hice:**
