@@ -15,5 +15,6 @@
 https://www.perplexity.ai/session/6aca0b61-779c-417b-9a2c-cf65f1d6bb66
 
 ## Búsqueda 3
-- **Pregunta que hice:**
-- **Dato obtenido:**
+- **Pregunta que hice:**# Normativa argentina de higiene y seguridad, y riesgos en turismo de naturaleza
+
+- **Dato obtenido:** https://www.perplexity.ai/session/f1ead832-67a8-4dc5-a3f9-352ef0d43913
