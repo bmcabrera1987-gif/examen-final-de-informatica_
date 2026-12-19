@@ -1,6 +1,7 @@
 [N-Riesgo-Afectados-Nivel-Medidadecontrol.csv](https://github.com/user-attachments/files/36593916/N-Riesgo-Afectados-Nivel-Medidadecontrol.csv)# Fuentes de investigación (Perplexity)
 
-**Enlace compartido del hilo de Perplexity:**
+**Enlace compartido del hilo de Perplexity:**[SINTESIIS. WORD.html](https://github.com/user-attachments/files/36594428/SINTESIIS.WORD.html)
+
 [Actividad-Riesgosprincipales-Prevencin.csv](https://github.com/user-attachments/files/36593501/Actividad-Riesgosprincipales-Prevencin.csv)
 
 ---
